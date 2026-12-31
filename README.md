@@ -12,9 +12,10 @@ Reproductor de música local para Android. Tu música, como se merece verse y es
 
 ## Descargar
 
-**[Descargar Cloud para Android](https://github.com/SergioCloudBautista/Cloud/releases/latest)** — baja el archivo `.apk` de la versión más reciente e instálalo en tu teléfono.
+**[Descargar Cloud para Android](https://github.com/SergioCloudBautista/Cloud/releases/latest)** — en la versión más reciente hay dos archivos, elige según tu Android:
 
-- Requiere **Android 13 o superior**
+- **`Cloud-v59.apk`** — versión normal, para **Android 13 o superior**
+- **`Cloud-Legacy-v59.apk`** — versión **Legacy**, para **Android 10, 11 y 12** (anteriores a Android 13). Es el mismo reproductor, en un paquete aparte para teléfonos viejitos.
 - Reproduce música guardada en tu teléfono (no es un servicio de streaming)
 - Al instalar fuera de Play Store, Android pedirá permitir la instalación y puede mostrar una advertencia de Play Protect
 
@@ -36,7 +37,7 @@ Reproductor de música local para Android. Tu música, como se merece verse y es
 - Todas tus canciones, favoritas y filtro Lossless
 - Orden alfabético, más recientes o mayor duración, con barra rápida por letra
 - Búsqueda por relevancia, álbumes, playlists y cola editable
-- Aleatorio que reparte artistas y evita repeticiones
+- Aleatorio total: lo prendes desde donde sea y la cola se vuelve toda tu biblioteca barajada, sin repetir y repartiendo artistas
 - Buscador de duplicados con calidad real de cada copia
 
 ### Herramientas
