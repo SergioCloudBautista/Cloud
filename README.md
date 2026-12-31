@@ -52,6 +52,6 @@ Si vas a editar etiquetas o portadas, prueba primero con una copia o un álbum c
 
 ## Apoya Cloud
 
-Cloud es gratis y lo seguirá siendo. Si te gusta y quieres apoyar su desarrollo, tu donación en Ko-fi ayuda a pagar las herramientas que uso para seguir perfeccionándolo. El link de donaciones se publica aquí mismo muy pronto.
+Cloud es gratis y lo seguirá siendo. Si te gusta y quieres apoyar su desarrollo, tu donación en Ko-fi ayuda a pagar las herramientas que uso para seguir perfeccionándolo. 👉 **[Apoyar en Ko-fi](https://ko-fi.com/cloudplayer)**
 
 Gracias por escuchar con Cloud. ☁️
